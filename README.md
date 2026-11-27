@@ -11,4 +11,6 @@ Pictures of my work.
 <img width="866" height="636" alt="Snímek obrazovky 2026-11-11 115216" src="https://github.com/user-attachments/assets/f6412def-1fbd-41d1-976e-f340e9b7cc93" />
 <img width="735" height="541" alt="Snímek obrazovky 2026-11-18 101424" src="https://github.com/user-attachments/assets/ea7ef9f6-f39a-46e6-8939-1ff89eb86e2b" />
 <img width="826" height="514" alt="Snímek obrazovky 2026-11-26 095017" src="https://github.com/user-attachments/assets/49e8ce56-b184-4093-9449-529364e6191d" />
+<img width="676" height="443" alt="Snímek obrazovky 2026-11-27 091933" src="https://github.com/user-attachments/assets/a3a2b803-58f7-41fd-bdd4-ed282f26965c" />
+
 
